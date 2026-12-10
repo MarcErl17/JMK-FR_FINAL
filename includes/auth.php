@@ -164,7 +164,7 @@ function is_admin(): bool
                 $st->execute([$u['id']]);
                 $result = $st->fetchColumn() === 'admin';
             } catch (PDOException $e) {
-                error_log('[JMK FR] is_admin: ' . $e->getMessage());
+                app_log_exception('is_admin query failed', $e);
             }
         }
     }
@@ -234,7 +234,7 @@ function remember_issue(int $userId): void
             ->execute([$userId, $selector, hash('sha256', $validator), $expires_at]);
         remember_cookie_set($selector . ':' . $validator, $expires);
     } catch (PDOException $e) {
-        error_log('[JMK FR] remember_issue: ' . $e->getMessage());
+        app_log_exception('remember_issue failed', $e);
     }
 }
 
@@ -260,7 +260,7 @@ function remember_restore(): void
             remember_cookie_set('', time() - 3600);   // invalid or expired token
         }
     } catch (PDOException $e) {
-        error_log('[JMK FR] remember_restore: ' . $e->getMessage());
+        app_log_exception('remember_restore failed', $e);
     }
 }
 
@@ -271,7 +271,7 @@ function remember_forget(): void
         try {
             $pdo->prepare('DELETE FROM remember_tokens WHERE selector = ?')->execute([$parts[0]]);
         } catch (PDOException $e) {
-            error_log('[JMK FR] remember_forget: ' . $e->getMessage());
+            app_log_exception('remember_forget failed', $e);
         }
     }
     remember_cookie_set('', time() - 3600);

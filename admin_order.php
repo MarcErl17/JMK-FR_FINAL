@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             flash_set('success', 'Order ' . $o['order_number'] . ' updated.');
         } catch (PDOException $e) {
             if ($pdo->inTransaction()) { $pdo->rollBack(); }
-            error_log('[JMK FR] admin update: ' . $e->getMessage());
+            app_log_exception('admin order update failed', $e);
             flash_set('error', 'The order could not be updated.');
         }
     }

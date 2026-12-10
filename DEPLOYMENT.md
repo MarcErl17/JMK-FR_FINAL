@@ -8,6 +8,11 @@ architecture: no framework, no MySQL, no database server.
 > is ready for cash-on-delivery / cash-on-pickup ordering, but it is **not ready
 > for real online payments** until a payment gateway is integrated and tested.
 
+> **Railway deployments:** see [`RAILWAY.md`](./RAILWAY.md). The database must
+> live on a persistent volume (normally `/data/database.sqlite`); the
+> application resolves that path automatically and initializes the schema once
+> for a genuinely empty database.
+
 ---
 
 ## 1. Production Readiness Checklist

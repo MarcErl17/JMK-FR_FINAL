@@ -15,7 +15,7 @@ Options -Indexes -Includes -ExecCGI
 </FilesMatch>
 
 # Deny access to version-control, internal, deployment and generated directories.
-RedirectMatch 404 (?i)/(\.git|\.hg|\.svn|includes|deploy|graphify-out|_legacy_backup)(/|$)
+RedirectMatch 404 (?i)/(\.git|\.hg|\.svn|includes|deploy|scripts|graphify-out|_legacy_backup)(/|$)
 
 # Deny hidden environment/config files.
 <FilesMatch "(?i)^\.(env|env\..*|git.*|htaccess|htpasswd)$">

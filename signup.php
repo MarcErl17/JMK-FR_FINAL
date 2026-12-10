@@ -81,7 +81,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 }
             }
         } catch (PDOException $e) {
-            error_log('[JMK FR] signup: ' . $e->getMessage());
+            app_log_exception('signup failed', $e);
             $errors[] = 'Something went wrong on our side. Please try again later.';
         }
     }

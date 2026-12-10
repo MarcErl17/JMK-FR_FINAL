@@ -8,14 +8,22 @@
  * Do not commit config.php: it is environment-specific. Never put real
  * credentials or secrets in this sample file.
  *
- * The database schema is NOT created automatically. Initialize it once with
- * database.sql before opening the site (see README_SETUP.md).
+ * The database schema is created automatically once from database.sql when the
+ * database file is genuinely new and empty (see includes/db.php). Existing
+ * databases are never altered or recreated. You can still import database.sql
+ * manually before the first request if you prefer (see README_SETUP.md).
+ *
+ * Railway: mount a persistent volume at /data. When config.php is absent,
+ * includes/db.php uses /data/database.sqlite automatically and creates the
+ * schema there once, only if the database is completely empty. Override the
+ * location with the JMK_DB_PATH (or DB_PATH) environment variable.
  */
 
 return [
     // ---- DATABASE SETTINGS (SQLite) ----
     // Absolute path to the single-file database. When config.php lives in
     // includes/, this resolves to <project-root>/database.sqlite.
+    // JMK_DB_PATH / DB_PATH override this value when set.
     'db_path' => __DIR__ . '/../database.sqlite',
 
     // ---- APP SETTINGS ----

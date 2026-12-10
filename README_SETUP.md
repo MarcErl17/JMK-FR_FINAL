@@ -33,11 +33,16 @@ The application does **not** use MySQL/MariaDB and does not need a database serv
 - Live database: `database.sqlite` (project root by default, **never commit**).
 - `includes/config.php` sets `db_path` to `__DIR__ . '/../database.sqlite'`, which
   resolves to `<project-root>/database.sqlite`.
+- `JMK_DB_PATH` (or `DB_PATH`) overrides the path without editing tracked files.
+  On Railway with a volume at `/data`, the app uses `/data/database.sqlite`
+  automatically; see [`RAILWAY.md`](./RAILWAY.md).
 - While the site runs, SQLite also creates `database.sqlite-wal` and
   `database.sqlite-shm` next to the database (WAL mode is enabled by `includes/db.php`).
 
-The schema is **not** created automatically. `includes/db.php` only opens the
-file; you must import `database.sql` once (below).
+`includes/db.php` initializes the schema automatically **once**, and only when the
+database is genuinely new and contains no application tables. Existing databases
+are never recreated, overwritten, or altered. You can still import `database.sql`
+manually if you prefer (below).
 
 ## 3. Installation
 
@@ -51,7 +56,9 @@ file; you must import `database.sql` once (below).
    Edit `includes/config.php` only if your database path or app settings differ.
    Keep `debug` set to `false` on a live site.
 
-3. Initialize the database (from the project root):
+3. Initialize the database (from the project root). This step is optional: on
+   the first request the application initializes a completely empty database
+   automatically. Manual import is still useful when you want explicit control:
 
    ```bash
    sqlite3 database.sqlite < database.sql

@@ -71,7 +71,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             if ($pdo->inTransaction()) { $pdo->rollBack(); }
             $dup->execute([$token, $u['id']]);
             if ($existing = $dup->fetchColumn()) { redirect('order.php?no=' . urlencode($existing)); }
-            error_log('[JMK FR] checkout: ' . $e->getMessage());
+            app_log_exception('checkout failed', $e);
             $errors[] = 'Your order could not be saved. Please try again.';
         }
     }

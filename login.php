@@ -67,7 +67,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         old_set(['identifier' => $identifier]);
         redirect($back);
     } catch (PDOException $e) {
-        error_log('[JMK FR] login: ' . $e->getMessage());
+        app_log_exception('login failed', $e);
         flash_set('error', 'Something went wrong on our side. Please try again later.');
         old_set(['identifier' => $identifier]);
         redirect($back);
