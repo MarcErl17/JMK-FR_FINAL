@@ -1,0 +1,735 @@
+{
+  "_legacy_backup/aboutus.php": {
+    "mtime": 1796880929.5220883,
+    "seen": 1796885218.0228255,
+    "ast_hash": "ba3f92582dd17faa1ceeaaa3e41d753e",
+    "semantic_hash": "ba3f92582dd17faa1ceeaaa3e41d753e"
+  },
+  "_legacy_backup/account.php": {
+    "mtime": 1796880929.5222106,
+    "seen": 1796885218.022858,
+    "ast_hash": "9c0dc86a66ae9ee578fc54348ae89b9e",
+    "semantic_hash": "9c0dc86a66ae9ee578fc54348ae89b9e"
+  },
+  "_legacy_backup/api/auth.php": {
+    "mtime": 1796880929.5223224,
+    "seen": 1796885218.022888,
+    "ast_hash": "f9d403e7e42dd97bc6f8a5b0cb8d6eb4",
+    "semantic_hash": "f9d403e7e42dd97bc6f8a5b0cb8d6eb4"
+  },
+  "_legacy_backup/auth.js": {
+    "mtime": 1796880929.5225325,
+    "seen": 1796885218.0229607,
+    "ast_hash": "2a144c75ea6608d0439ec55594d0ec1c",
+    "semantic_hash": "2a144c75ea6608d0439ec55594d0ec1c"
+  },
+  "_legacy_backup/cart.js": {
+    "mtime": 1796880929.5226967,
+    "seen": 1796885218.0229897,
+    "ast_hash": "55264a0488443a8a020a696c5fcb97aa",
+    "semantic_hash": "55264a0488443a8a020a696c5fcb97aa"
+  },
+  "_legacy_backup/cart.php": {
+    "mtime": 1796880929.52278,
+    "seen": 1796885218.0230305,
+    "ast_hash": "00fd4e141c7d95ee7ae9444919067260",
+    "semantic_hash": "00fd4e141c7d95ee7ae9444919067260"
+  },
+  "_legacy_backup/contact.php": {
+    "mtime": 1796880929.522939,
+    "seen": 1796885218.0230777,
+    "ast_hash": "d3b8536d95a1ba9c6fbaa4b0e7a62203",
+    "semantic_hash": "d3b8536d95a1ba9c6fbaa4b0e7a62203"
+  },
+  "_legacy_backup/forgot-password.php": {
+    "mtime": 1796880929.5231164,
+    "seen": 1796885218.0231082,
+    "ast_hash": "b500b1b7c88d9eafb44542152ecf4955",
+    "semantic_hash": "b500b1b7c88d9eafb44542152ecf4955"
+  },
+  "_legacy_backup/includes/auth.php": {
+    "mtime": 1796880929.5232277,
+    "seen": 1796885218.0231378,
+    "ast_hash": "c345f21001fc9a50e30ef10471c96227",
+    "semantic_hash": "c345f21001fc9a50e30ef10471c96227"
+  },
+  "_legacy_backup/includes/auth_bottom.php": {
+    "mtime": 1796880929.5233328,
+    "seen": 1796885218.0231712,
+    "ast_hash": "f5faa0bafd7177a5da5d586dae1e605b",
+    "semantic_hash": "f5faa0bafd7177a5da5d586dae1e605b"
+  },
+  "_legacy_backup/includes/auth_top.php": {
+    "mtime": 1796880929.5234,
+    "seen": 1796885218.0232043,
+    "ast_hash": "5f6d69f0c8d5dbb903f8041aaf9a3092",
+    "semantic_hash": "5f6d69f0c8d5dbb903f8041aaf9a3092"
+  },
+  "_legacy_backup/includes/config.sample.php": {
+    "mtime": 1796880929.5235102,
+    "seen": 1796885218.023271,
+    "ast_hash": "42ccfc953010e9b9de4c5be8d068defa",
+    "semantic_hash": "42ccfc953010e9b9de4c5be8d068defa"
+  },
+  "_legacy_backup/includes/db.php": {
+    "mtime": 1796880929.5235648,
+    "seen": 1796885218.0233054,
+    "ast_hash": "7ed8f4b74e3e0d42505b793e6d4986b0",
+    "semantic_hash": "7ed8f4b74e3e0d42505b793e6d4986b0"
+  },
+  "_legacy_backup/includes/flash_banner.php": {
+    "mtime": 1796880929.5236146,
+    "seen": 1796885218.0233388,
+    "ast_hash": "441871576bda5cb67ac28831406a8ad5",
+    "semantic_hash": "441871576bda5cb67ac28831406a8ad5"
+  },
+  "_legacy_backup/includes/flash_messages.php": {
+    "mtime": 1796880929.5236661,
+    "seen": 1796885218.023377,
+    "ast_hash": "ba6b434f04831b922e52364e623f7a82",
+    "semantic_hash": "ba6b434f04831b922e52364e623f7a82"
+  },
+  "_legacy_backup/includes/nav_auth.php": {
+    "mtime": 1796880929.5237174,
+    "seen": 1796885218.0234115,
+    "ast_hash": "90444750d6a53696eada6a1d593124d7",
+    "semantic_hash": "90444750d6a53696eada6a1d593124d7"
+  },
+  "_legacy_backup/index.php": {
+    "mtime": 1796880929.5238776,
+    "seen": 1796885218.023448,
+    "ast_hash": "a3cd61f0c0c420ea28f6ad7d39a8ac01",
+    "semantic_hash": "a3cd61f0c0c420ea28f6ad7d39a8ac01"
+  },
+  "_legacy_backup/login.php": {
+    "mtime": 1796880929.5241067,
+    "seen": 1796885218.0234778,
+    "ast_hash": "f4dbb4dbbfdc787a9f2c449721c87b6c",
+    "semantic_hash": "f4dbb4dbbfdc787a9f2c449721c87b6c"
+  },
+  "_legacy_backup/logout.php": {
+    "mtime": 1796880929.5241606,
+    "seen": 1796885218.0235074,
+    "ast_hash": "b99529c10046a43afd67a4fa2d0c5f03",
+    "semantic_hash": "b99529c10046a43afd67a4fa2d0c5f03"
+  },
+  "_legacy_backup/modal.js": {
+    "mtime": 1796880929.5242317,
+    "seen": 1796885218.0235362,
+    "ast_hash": "eb3b3df5abdb4b70deafc4f56de36482",
+    "semantic_hash": "eb3b3df5abdb4b70deafc4f56de36482"
+  },
+  "_legacy_backup/older_nested_copy/api/auth.php": {
+    "mtime": 1796880929.5245726,
+    "seen": 1796885218.0235686,
+    "ast_hash": "f9d403e7e42dd97bc6f8a5b0cb8d6eb4",
+    "semantic_hash": "f9d403e7e42dd97bc6f8a5b0cb8d6eb4"
+  },
+  "_legacy_backup/older_nested_copy/assets/css/auth.css": {
+    "mtime": 1796880929.524815,
+    "seen": 1796885218.0236866,
+    "ast_hash": "3633867f1ff2f1c6aa0f783232aeb1e7",
+    "semantic_hash": "3633867f1ff2f1c6aa0f783232aeb1e7",
+    "ast_empty": true
+  },
+  "_legacy_backup/older_nested_copy/assets/css/landing.css": {
+    "mtime": 1796880929.524897,
+    "seen": 1796885218.0236888,
+    "ast_hash": "40f37c80061489ab94b24c7d517a2447",
+    "semantic_hash": "40f37c80061489ab94b24c7d517a2447",
+    "ast_empty": true
+  },
+  "_legacy_backup/older_nested_copy/assets/css/nav-auth.css": {
+    "mtime": 1796880929.524954,
+    "seen": 1796885218.0236905,
+    "ast_hash": "60994b0368b2dac61758e6c2253b69e3",
+    "semantic_hash": "60994b0368b2dac61758e6c2253b69e3",
+    "ast_empty": true
+  },
+  "_legacy_backup/older_nested_copy/assets/js/auth.js": {
+    "mtime": 1796880929.525489,
+    "seen": 1796885218.0236926,
+    "ast_hash": "2a144c75ea6608d0439ec55594d0ec1c",
+    "semantic_hash": "2a144c75ea6608d0439ec55594d0ec1c"
+  },
+  "_legacy_backup/older_nested_copy/assets/js/modal.js": {
+    "mtime": 1796880929.525638,
+    "seen": 1796885218.0237367,
+    "ast_hash": "eb3b3df5abdb4b70deafc4f56de36482",
+    "semantic_hash": "eb3b3df5abdb4b70deafc4f56de36482"
+  },
+  "_legacy_backup/older_nested_copy/cart.js": {
+    "mtime": 1796880929.5258875,
+    "seen": 1796885218.0237942,
+    "ast_hash": "55264a0488443a8a020a696c5fcb97aa",
+    "semantic_hash": "55264a0488443a8a020a696c5fcb97aa"
+  },
+  "_legacy_backup/product.php": {
+    "mtime": 1796880929.5369115,
+    "seen": 1796885218.0238397,
+    "ast_hash": "f09616df4d5f5af095f593e7d342ddd3",
+    "semantic_hash": "f09616df4d5f5af095f593e7d342ddd3"
+  },
+  "_legacy_backup/signup.php": {
+    "mtime": 1796880929.537071,
+    "seen": 1796885218.0238802,
+    "ast_hash": "cecf3e8b7c71fb65e19dc350bbe95ab0",
+    "semantic_hash": "cecf3e8b7c71fb65e19dc350bbe95ab0"
+  },
+  "aboutus.php": {
+    "mtime": 1796880929.537225,
+    "seen": 1796885218.0239205,
+    "ast_hash": "308a6c266b2776ada895b6c66ccabac0",
+    "semantic_hash": "308a6c266b2776ada895b6c66ccabac0"
+  },
+  "account.php": {
+    "mtime": 1796892388.3752072,
+    "seen": 1796892726.8335648,
+    "ast_hash": "fa42235f227fb5609f711915aa0dee71",
+    "semantic_hash": ""
+  },
+  "admin.php": {
+    "mtime": 1796880929.5374267,
+    "seen": 1796885218.0239885,
+    "ast_hash": "8363755fa67dfe927825a05e391e26bc",
+    "semantic_hash": "8363755fa67dfe927825a05e391e26bc"
+  },
+  "admin_order.php": {
+    "mtime": 1796891489.2220163,
+    "seen": 1796891731.527656,
+    "ast_hash": "48d7821027d2e03e080258fb58886642",
+    "semantic_hash": ""
+  },
+  "admin_orders.php": {
+    "mtime": 1796892388.370207,
+    "seen": 1796892726.833622,
+    "ast_hash": "53147ab662e58c2705199aa2f07d587f",
+    "semantic_hash": ""
+  },
+  "assets/css/auth.css": {
+    "mtime": 1796880929.5376604,
+    "seen": 1796885218.0240622,
+    "ast_hash": "3633867f1ff2f1c6aa0f783232aeb1e7",
+    "semantic_hash": "3633867f1ff2f1c6aa0f783232aeb1e7",
+    "ast_empty": true
+  },
+  "assets/css/landing.css": {
+    "mtime": 1796880929.537785,
+    "seen": 1796885218.0240643,
+    "ast_hash": "40f37c80061489ab94b24c7d517a2447",
+    "semantic_hash": "40f37c80061489ab94b24c7d517a2447",
+    "ast_empty": true
+  },
+  "assets/css/nav-auth.css": {
+    "mtime": 1796880929.5379136,
+    "seen": 1796885218.0240657,
+    "ast_hash": "5aa8b96dc86f1121881324fe707403a0",
+    "semantic_hash": "5aa8b96dc86f1121881324fe707403a0",
+    "ast_empty": true
+  },
+  "assets/css/shop.css": {
+    "mtime": 1796880929.53799,
+    "seen": 1796885218.0240676,
+    "ast_hash": "05e518e2bf84d4148f17d69f99dea50c",
+    "semantic_hash": "05e518e2bf84d4148f17d69f99dea50c",
+    "ast_empty": true
+  },
+  "cart.js": {
+    "mtime": 1796880929.5408227,
+    "seen": 1796885218.0240698,
+    "ast_hash": "bb5e68a0879878218d83c005c2773db3",
+    "semantic_hash": "bb5e68a0879878218d83c005c2773db3"
+  },
+  "cart.php": {
+    "mtime": 1796880929.5409286,
+    "seen": 1796885218.0240953,
+    "ast_hash": "1291602d26ccc016265da08de53e8be4",
+    "semantic_hash": "1291602d26ccc016265da08de53e8be4"
+  },
+  "checkout.php": {
+    "mtime": 1796880929.5410383,
+    "seen": 1796885218.0241244,
+    "ast_hash": "e5c3d4f565b994a9ab829f1b75aaa769",
+    "semantic_hash": "e5c3d4f565b994a9ab829f1b75aaa769"
+  },
+  "contact.php": {
+    "mtime": 1796880929.5412004,
+    "seen": 1796885218.0241492,
+    "ast_hash": "dd770bfae30ec5a42c30ee40e0d41d12",
+    "semantic_hash": "dd770bfae30ec5a42c30ee40e0d41d12"
+  },
+  "forgot-password.php": {
+    "mtime": 1796880929.5530019,
+    "seen": 1796885218.0241735,
+    "ast_hash": "b500b1b7c88d9eafb44542152ecf4955",
+    "semantic_hash": "b500b1b7c88d9eafb44542152ecf4955"
+  },
+  "includes/auth.php": {
+    "mtime": 1796893533.4767654,
+    "seen": 1796893976.611697,
+    "ast_hash": "4d221ce3900013dceb720a273ec5b709",
+    "semantic_hash": ""
+  },
+  "includes/auth_bottom.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.0242276,
+    "ast_hash": "f5faa0bafd7177a5da5d586dae1e605b",
+    "semantic_hash": "f5faa0bafd7177a5da5d586dae1e605b"
+  },
+  "includes/auth_top.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.0242562,
+    "ast_hash": "5f6d69f0c8d5dbb903f8041aaf9a3092",
+    "semantic_hash": "5f6d69f0c8d5dbb903f8041aaf9a3092"
+  },
+  "includes/config.sample.php": {
+    "mtime": 1796893533.4767654,
+    "seen": 1796893976.6117685,
+    "ast_hash": "789448b25b5ceefc80ab97b7443cb56f",
+    "semantic_hash": ""
+  },
+  "includes/db.php": {
+    "mtime": 1796885795.2045975,
+    "seen": 1796891731.528089,
+    "ast_hash": "f0989a3e3a4789efe6d951e80e7e9f76",
+    "semantic_hash": ""
+  },
+  "includes/flash_banner.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.0243943,
+    "ast_hash": "441871576bda5cb67ac28831406a8ad5",
+    "semantic_hash": "441871576bda5cb67ac28831406a8ad5"
+  },
+  "includes/flash_messages.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.02443,
+    "ast_hash": "ba6b434f04831b922e52364e623f7a82",
+    "semantic_hash": "ba6b434f04831b922e52364e623f7a82"
+  },
+  "includes/nav_auth.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.0244656,
+    "ast_hash": "cc0bf3405b246bea3439fbae99abaeeb",
+    "semantic_hash": "cc0bf3405b246bea3439fbae99abaeeb"
+  },
+  "includes/products.php": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796885218.024506,
+    "ast_hash": "06e83a17601a6136ae1536e0eeb4cb73",
+    "semantic_hash": "06e83a17601a6136ae1536e0eeb4cb73"
+  },
+  "includes/shop.php": {
+    "mtime": 1796892388.370207,
+    "seen": 1796892726.8341947,
+    "ast_hash": "422c83d30382052986b221f5fc0368ca",
+    "semantic_hash": ""
+  },
+  "index.php": {
+    "mtime": 1796880929.5540884,
+    "seen": 1796885218.0245843,
+    "ast_hash": "3bd14de861562cf526a5867f9a569d31",
+    "semantic_hash": "3bd14de861562cf526a5867f9a569d31"
+  },
+  "login.php": {
+    "mtime": 1796880929.5543249,
+    "seen": 1796885218.0246341,
+    "ast_hash": "5fa0bd95103a7ad44232e48f4c0c0f03",
+    "semantic_hash": "5fa0bd95103a7ad44232e48f4c0c0f03"
+  },
+  "logout.php": {
+    "mtime": 1796880929.554404,
+    "seen": 1796885218.0246632,
+    "ast_hash": "b99529c10046a43afd67a4fa2d0c5f03",
+    "semantic_hash": "b99529c10046a43afd67a4fa2d0c5f03"
+  },
+  "order.php": {
+    "mtime": 1796880929.5544775,
+    "seen": 1796885218.0246897,
+    "ast_hash": "6b91375d52c817d4249ce867bbb10cc9",
+    "semantic_hash": "6b91375d52c817d4249ce867bbb10cc9"
+  },
+  "payment.php": {
+    "mtime": 1796891489.2220163,
+    "seen": 1796891731.528332,
+    "ast_hash": "ba84311d6ded0c3cc5aee3b3af61d3f7",
+    "semantic_hash": ""
+  },
+  "product.php": {
+    "mtime": 1796880929.5547214,
+    "seen": 1796885218.0247395,
+    "ast_hash": "df8bc3a36a030b843065ebb626309a43",
+    "semantic_hash": "df8bc3a36a030b843065ebb626309a43"
+  },
+  "signup.php": {
+    "mtime": 1796880929.5548878,
+    "seen": 1796885218.024764,
+    "ast_hash": "78337ae26b87805353a7a56fe00e6b8f",
+    "semantic_hash": "78337ae26b87805353a7a56fe00e6b8f"
+  },
+  "README_SETUP.md": {
+    "mtime": 1796893861.0289247,
+    "seen": 1796893976.6121287,
+    "ast_hash": "c57e9da892aa834342c8ec99213fac4c",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/README_SETUP.md": {
+    "mtime": 1796880929.5219154,
+    "seen": 1796891731.5283904,
+    "ast_hash": "8acfcb8f6de2a5d99db85c7140918854",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/aboutus.html": {
+    "mtime": 1796880929.522017,
+    "seen": 1796891731.5283918,
+    "ast_hash": "4a0cd517e456d370de5243ae680ea6e6",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/account.html": {
+    "mtime": 1796880929.5221522,
+    "seen": 1796891731.5283935,
+    "ast_hash": "5647954a9c6ce65fbe8efb54394af5eb",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/cart.html": {
+    "mtime": 1796880929.522631,
+    "seen": 1796891731.528395,
+    "ast_hash": "3c68b29420f5621f60e51e7812aba4f1",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/contact.html": {
+    "mtime": 1796880929.5228562,
+    "seen": 1796891731.5283964,
+    "ast_hash": "b0844a14e1cf5cce6077037598bd89ce",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/index.html": {
+    "mtime": 1796880929.5237978,
+    "seen": 1796891731.5283976,
+    "ast_hash": "cb421233dfeccf61e7940d1973d35ba7",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/landing.html": {
+    "mtime": 1796880929.5239666,
+    "seen": 1796891731.528399,
+    "ast_hash": "feece992d1bc1afcaa330ccb6cad2425",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/login.html": {
+    "mtime": 1796880929.5240376,
+    "seen": 1796891731.528401,
+    "ast_hash": "965a7bad1868cec9f875c757c1f9ed1e",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/README_SETUP.md": {
+    "mtime": 1796880929.524292,
+    "seen": 1796891731.5284019,
+    "ast_hash": "8acfcb8f6de2a5d99db85c7140918854",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/aboutus.html": {
+    "mtime": 1796880929.5243518,
+    "seen": 1796891731.5284033,
+    "ast_hash": "4a0cd517e456d370de5243ae680ea6e6",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/account.html": {
+    "mtime": 1796880929.5244653,
+    "seen": 1796891731.5284047,
+    "ast_hash": "5647954a9c6ce65fbe8efb54394af5eb",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/cart.html": {
+    "mtime": 1796880929.5258062,
+    "seen": 1796891731.528406,
+    "ast_hash": "3c68b29420f5621f60e51e7812aba4f1",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/contact.html": {
+    "mtime": 1796880929.5259748,
+    "seen": 1796891731.5284073,
+    "ast_hash": "b0844a14e1cf5cce6077037598bd89ce",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/index.html": {
+    "mtime": 1796880929.536369,
+    "seen": 1796891731.5284088,
+    "ast_hash": "cb421233dfeccf61e7940d1973d35ba7",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/landing.html": {
+    "mtime": 1796880929.5364754,
+    "seen": 1796891731.5284102,
+    "ast_hash": "feece992d1bc1afcaa330ccb6cad2425",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/login.html": {
+    "mtime": 1796880929.5365531,
+    "seen": 1796891731.5284116,
+    "ast_hash": "965a7bad1868cec9f875c757c1f9ed1e",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/product.html": {
+    "mtime": 1796880929.536649,
+    "seen": 1796891731.5284128,
+    "ast_hash": "5a120a105ebac40e8a3687f902efe46f",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/signup.html": {
+    "mtime": 1796880929.5367322,
+    "seen": 1796891731.5284142,
+    "ast_hash": "f6b4b05e117ece45f5c397934b1caa4d",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/product.html": {
+    "mtime": 1796880929.5368233,
+    "seen": 1796891731.5284157,
+    "ast_hash": "0a4f00ea6c8b1f2d8a31afe5ee30b76e",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/signup.html": {
+    "mtime": 1796880929.5369883,
+    "seen": 1796891731.5284173,
+    "ast_hash": "f6b4b05e117ece45f5c397934b1caa4d",
+    "semantic_hash": ""
+  },
+  "aboutus.html": {
+    "mtime": 1796880929.5371351,
+    "seen": 1796891731.5284188,
+    "ast_hash": "792dcfa8e24ea9ebe01d3c2a2a7c7709",
+    "semantic_hash": ""
+  },
+  "account.html": {
+    "mtime": 1796880929.5372825,
+    "seen": 1796891731.528422,
+    "ast_hash": "b240ad33915ba7f5f8607580289f8b09",
+    "semantic_hash": ""
+  },
+  "cart.html": {
+    "mtime": 1796880929.540743,
+    "seen": 1796891731.528424,
+    "ast_hash": "ce5aa35c1c6b4c5f202ad7f6183da6fb",
+    "semantic_hash": ""
+  },
+  "contact.html": {
+    "mtime": 1796880929.5411124,
+    "seen": 1796891731.5284252,
+    "ast_hash": "1ea8bd03eb7174ec5c11a83462300717",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1796880929.5532987,
+    "seen": 1796891731.5284264,
+    "ast_hash": "8388efa7bec306d56085e4b8708a0a00",
+    "semantic_hash": ""
+  },
+  "landing.html": {
+    "mtime": 1796880929.5541637,
+    "seen": 1796891731.528428,
+    "ast_hash": "8388efa7bec306d56085e4b8708a0a00",
+    "semantic_hash": ""
+  },
+  "login.html": {
+    "mtime": 1796880929.5542388,
+    "seen": 1796891731.5284293,
+    "ast_hash": "602abdcdf957c1ed8c4304bed34945ec",
+    "semantic_hash": ""
+  },
+  "migration_plan.md": {
+    "mtime": 1796892680.9952173,
+    "seen": 1796892726.8351793,
+    "ast_hash": "72c2fab64acdccf6ad3ff6ed4ba5ffa9",
+    "semantic_hash": ""
+  },
+  "product.html": {
+    "mtime": 1796880929.5546243,
+    "seen": 1796891731.528432,
+    "ast_hash": "eb37040cdc9a6464ffafea512c301753",
+    "semantic_hash": ""
+  },
+  "signup.html": {
+    "mtime": 1796880929.554795,
+    "seen": 1796891731.528433,
+    "ast_hash": "7eff656efca8d324af1c47a599a1f62d",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/d1.svg": {
+    "mtime": 1796880929.5250103,
+    "seen": 1796891731.5284348,
+    "ast_hash": "3d24728f9ebe9ca0be177a10f11b576c",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/d2.svg": {
+    "mtime": 1796880929.5250676,
+    "seen": 1796891731.528436,
+    "ast_hash": "7bd5b7c03ced968102fbf3d39fc2b579",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/d3.svg": {
+    "mtime": 1796880929.525171,
+    "seen": 1796891731.5284376,
+    "ast_hash": "663cf097575cf8c724c9e1132e76d4c1",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/s1.svg": {
+    "mtime": 1796880929.5252626,
+    "seen": 1796891731.5284393,
+    "ast_hash": "7b3d8e2d36f7fac1e2b78574b94aed51",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/s2.svg": {
+    "mtime": 1796880929.5253334,
+    "seen": 1796891731.5284405,
+    "ast_hash": "c34d3e15cc81d8629964bc8149dde13c",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/assets/img/s3.svg": {
+    "mtime": 1796880929.525412,
+    "seen": 1796891731.528442,
+    "ast_hash": "0dcd6640f4b59ff66d5ac0def4ec93dc",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/food1.jpg": {
+    "mtime": 1796880929.529152,
+    "seen": 1796891731.5284429,
+    "ast_hash": "35cf66912ca6dcbb2e3d07d21b631e64",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/food2.jpg": {
+    "mtime": 1796880929.5335388,
+    "seen": 1796891731.528444,
+    "ast_hash": "b855cd0b1a066b0536960f30d2110e18",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/food3.jpg": {
+    "mtime": 1796880929.5360258,
+    "seen": 1796891731.5284455,
+    "ast_hash": "07104f8dfc39d9c8746401b52117fb0e",
+    "semantic_hash": ""
+  },
+  "_legacy_backup/older_nested_copy/heroimg.jpg": {
+    "mtime": 1796880929.5362754,
+    "seen": 1796891731.5284467,
+    "ast_hash": "e12a0ed6902eafb4cbbb98b7268e5833",
+    "semantic_hash": ""
+  },
+  "assets/img/bukojuice.jpg": {
+    "mtime": 1796880929.5382967,
+    "seen": 1796891731.5284476,
+    "ast_hash": "fdb485d8da5645eb2fd1bd281f0e1f0b",
+    "semantic_hash": ""
+  },
+  "assets/img/calamnsi_juice.jpg": {
+    "mtime": 1796880929.5386858,
+    "seen": 1796891731.5284493,
+    "ast_hash": "ec05bb4f5e3be253f0e0a3ba629da203",
+    "semantic_hash": ""
+  },
+  "assets/img/d1.svg": {
+    "mtime": 1796880929.5387595,
+    "seen": 1796891731.5284505,
+    "ast_hash": "3d24728f9ebe9ca0be177a10f11b576c",
+    "semantic_hash": ""
+  },
+  "assets/img/d2.svg": {
+    "mtime": 1796880929.5388286,
+    "seen": 1796891731.528452,
+    "ast_hash": "7bd5b7c03ced968102fbf3d39fc2b579",
+    "semantic_hash": ""
+  },
+  "assets/img/d3.svg": {
+    "mtime": 1796880929.538895,
+    "seen": 1796891731.528453,
+    "ast_hash": "663cf097575cf8c724c9e1132e76d4c1",
+    "semantic_hash": ""
+  },
+  "assets/img/halohalo.jpg": {
+    "mtime": 1796880929.5391881,
+    "seen": 1796891731.5284543,
+    "ast_hash": "479c3200889a1a301647378c77f5da9c",
+    "semantic_hash": ""
+  },
+  "assets/img/letche_flan.jpg": {
+    "mtime": 1796880929.5398796,
+    "seen": 1796891731.5284557,
+    "ast_hash": "4f9cb8f05e80e2dbc0de6177bdc40e9b",
+    "semantic_hash": ""
+  },
+  "assets/img/mango_shake.jpg": {
+    "mtime": 1796880929.540008,
+    "seen": 1796891731.528457,
+    "ast_hash": "030bddcbc44f19a95502b66e571e98d7",
+    "semantic_hash": ""
+  },
+  "assets/img/s1.svg": {
+    "mtime": 1796880929.5400999,
+    "seen": 1796891731.5284584,
+    "ast_hash": "7b3d8e2d36f7fac1e2b78574b94aed51",
+    "semantic_hash": ""
+  },
+  "assets/img/s2.svg": {
+    "mtime": 1796880929.5401692,
+    "seen": 1796891731.5284598,
+    "ast_hash": "c34d3e15cc81d8629964bc8149dde13c",
+    "semantic_hash": ""
+  },
+  "assets/img/s3.svg": {
+    "mtime": 1796880929.5402374,
+    "seen": 1796891731.5284607,
+    "ast_hash": "0dcd6640f4b59ff66d5ac0def4ec93dc",
+    "semantic_hash": ""
+  },
+  "assets/img/turon.jpg": {
+    "mtime": 1796880929.5406673,
+    "seen": 1796891731.5284622,
+    "ast_hash": "943f263b93c688d29cd74568dc177717",
+    "semantic_hash": ""
+  },
+  "food1.jpg": {
+    "mtime": 1796880929.544847,
+    "seen": 1796891731.5284636,
+    "ast_hash": "35cf66912ca6dcbb2e3d07d21b631e64",
+    "semantic_hash": ""
+  },
+  "food2.jpg": {
+    "mtime": 1796880929.550111,
+    "seen": 1796891731.5284646,
+    "ast_hash": "b855cd0b1a066b0536960f30d2110e18",
+    "semantic_hash": ""
+  },
+  "food3.jpg": {
+    "mtime": 1796880929.552818,
+    "seen": 1796891731.528466,
+    "ast_hash": "07104f8dfc39d9c8746401b52117fb0e",
+    "semantic_hash": ""
+  },
+  "heroimg.jpg": {
+    "mtime": 1796880929.5530019,
+    "seen": 1796891731.5284674,
+    "ast_hash": "e12a0ed6902eafb4cbbb98b7268e5833",
+    "semantic_hash": ""
+  },
+  "assets/js/auth.js": {
+    "mtime": 1796892556.1126006,
+    "seen": 1796892726.833789,
+    "ast_hash": "a1a3208c5b5ef86e9c32b8ac154922c2",
+    "semantic_hash": ""
+  },
+  "deploy/backup-jmk-fr.sh": {
+    "mtime": 1796893907.7426605,
+    "seen": 1796893976.611665,
+    "ast_hash": "0d4c26245013ccd78be89f061c222b65",
+    "semantic_hash": ""
+  },
+  "deploy/restore-jmk-fr.sh": {
+    "mtime": 1796893604.4198828,
+    "seen": 1796893976.6116672,
+    "ast_hash": "42586e7930678a791ac423f1cdc1f4f3",
+    "semantic_hash": ""
+  },
+  "DEPLOYMENT.md": {
+    "mtime": 1796893720.3560817,
+    "seen": 1796893976.6121264,
+    "ast_hash": "ea1c73106120e14c7fcb0dc06ffc6ed3",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,691 @@
+{
+  "communities": {
+    "0": [
+      "jmk_fr_assets_js_profile",
+      "jmk_fr_assets_js_profile_closedropdowns",
+      "jmk_fr_assets_js_profile_closemodal",
+      "jmk_fr_assets_js_profile_closepostmenu",
+      "jmk_fr_assets_js_profile_closesidebar",
+      "jmk_fr_assets_js_profile_commentcount",
+      "jmk_fr_assets_js_profile_displayname",
+      "jmk_fr_assets_js_profile_dologout",
+      "jmk_fr_assets_js_profile_el",
+      "jmk_fr_assets_js_profile_fillchips",
+      "jmk_fr_assets_js_profile_get",
+      "jmk_fr_assets_js_profile_icon",
+      "jmk_fr_assets_js_profile_isfav",
+      "jmk_fr_assets_js_profile_isliked",
+      "jmk_fr_assets_js_profile_list",
+      "jmk_fr_assets_js_profile_load",
+      "jmk_fr_assets_js_profile_openedit",
+      "jmk_fr_assets_js_profile_openmodal",
+      "jmk_fr_assets_js_profile_openpostmenu",
+      "jmk_fr_assets_js_profile_openpostmenu_item",
+      "jmk_fr_assets_js_profile_opensidebar",
+      "jmk_fr_assets_js_profile_parsedate",
+      "jmk_fr_assets_js_profile_parsetags",
+      "jmk_fr_assets_js_profile_peso",
+      "jmk_fr_assets_js_profile_phototile",
+      "jmk_fr_assets_js_profile_pickimage",
+      "jmk_fr_assets_js_profile_postcard",
+      "jmk_fr_assets_js_profile_rendercomments",
+      "jmk_fr_assets_js_profile_rendernotifs",
+      "jmk_fr_assets_js_profile_renderprofile",
+      "jmk_fr_assets_js_profile_renderstats",
+      "jmk_fr_assets_js_profile_rendertab",
+      "jmk_fr_assets_js_profile_save",
+      "jmk_fr_assets_js_profile_setdrop",
+      "jmk_fr_assets_js_profile_settab",
+      "jmk_fr_assets_js_profile_squareavatar",
+      "jmk_fr_assets_js_profile_start",
+      "jmk_fr_assets_js_profile_toast",
+      "jmk_fr_assets_js_profile_toggledrop",
+      "jmk_fr_assets_js_profile_traptab",
+      "jmk_fr_assets_js_profile_updatebiocount",
+      "jmk_fr_assets_js_profile_usercomments",
+      "jmk_fr_assets_js_profile_visibleposts",
+      "jmk_fr_assets_js_profile_wire"
+    ],
+    "1": [
+      "jmk_fr_assets_js_auth",
+      "jmk_fr_assets_js_auth_boot",
+      "jmk_fr_assets_js_auth_busy",
+      "jmk_fr_assets_js_auth_call",
+      "jmk_fr_assets_js_auth_currentuser",
+      "jmk_fr_assets_js_auth_el",
+      "jmk_fr_assets_js_auth_firstname",
+      "jmk_fr_assets_js_auth_flash",
+      "jmk_fr_assets_js_auth_init",
+      "jmk_fr_assets_js_auth_initaccount",
+      "jmk_fr_assets_js_auth_initlogin",
+      "jmk_fr_assets_js_auth_initsignup",
+      "jmk_fr_assets_js_auth_initsignup_checkconfirm",
+      "jmk_fr_assets_js_auth_initsignup_checkemail",
+      "jmk_fr_assets_js_auth_initsignup_checkname",
+      "jmk_fr_assets_js_auth_initsignup_checkpw",
+      "jmk_fr_assets_js_auth_initsignup_checkterms",
+      "jmk_fr_assets_js_auth_initsignup_checkuser",
+      "jmk_fr_assets_js_auth_initsignup_strength",
+      "jmk_fr_assets_js_auth_login",
+      "jmk_fr_assets_js_auth_logout",
+      "jmk_fr_assets_js_auth_read",
+      "jmk_fr_assets_js_auth_register",
+      "jmk_fr_assets_js_auth_remove",
+      "jmk_fr_assets_js_auth_renderbanner",
+      "jmk_fr_assets_js_auth_rendernav",
+      "jmk_fr_assets_js_auth_rendernav_link",
+      "jmk_fr_assets_js_auth_safenext",
+      "jmk_fr_assets_js_auth_seterror",
+      "jmk_fr_assets_js_auth_settermserror",
+      "jmk_fr_assets_js_auth_showmessages",
+      "jmk_fr_assets_js_auth_takeflash",
+      "jmk_fr_assets_js_auth_takeold",
+      "jmk_fr_assets_js_auth_wirepasswordtoggles",
+      "jmk_fr_assets_js_auth_write"
+    ],
+    "2": [
+      "legacy_backup_auth",
+      "legacy_backup_auth_boot",
+      "legacy_backup_auth_busy",
+      "legacy_backup_auth_call",
+      "legacy_backup_auth_currentuser",
+      "legacy_backup_auth_el",
+      "legacy_backup_auth_firstname",
+      "legacy_backup_auth_flash",
+      "legacy_backup_auth_init",
+      "legacy_backup_auth_initaccount",
+      "legacy_backup_auth_initlogin",
+      "legacy_backup_auth_initsignup",
+      "legacy_backup_auth_initsignup_checkconfirm",
+      "legacy_backup_auth_initsignup_checkemail",
+      "legacy_backup_auth_initsignup_checkname",
+      "legacy_backup_auth_initsignup_checkpw",
+      "legacy_backup_auth_initsignup_checkterms",
+      "legacy_backup_auth_initsignup_checkuser",
+      "legacy_backup_auth_initsignup_strength",
+      "legacy_backup_auth_login",
+      "legacy_backup_auth_logout",
+      "legacy_backup_auth_read",
+      "legacy_backup_auth_register",
+      "legacy_backup_auth_remove",
+      "legacy_backup_auth_renderbanner",
+      "legacy_backup_auth_rendernav",
+      "legacy_backup_auth_rendernav_link",
+      "legacy_backup_auth_safenext",
+      "legacy_backup_auth_seterror",
+      "legacy_backup_auth_settermserror",
+      "legacy_backup_auth_showmessages",
+      "legacy_backup_auth_takeflash",
+      "legacy_backup_auth_takeold",
+      "legacy_backup_auth_wirepasswordtoggles",
+      "legacy_backup_auth_write"
+    ],
+    "3": [
+      "legacy_backup_older_nested_copy_assets_js_auth",
+      "legacy_backup_older_nested_copy_assets_js_auth_boot",
+      "legacy_backup_older_nested_copy_assets_js_auth_busy",
+      "legacy_backup_older_nested_copy_assets_js_auth_call",
+      "legacy_backup_older_nested_copy_assets_js_auth_currentuser",
+      "legacy_backup_older_nested_copy_assets_js_auth_el",
+      "legacy_backup_older_nested_copy_assets_js_auth_firstname",
+      "legacy_backup_older_nested_copy_assets_js_auth_flash",
+      "legacy_backup_older_nested_copy_assets_js_auth_init",
+      "legacy_backup_older_nested_copy_assets_js_auth_initaccount",
+      "legacy_backup_older_nested_copy_assets_js_auth_initlogin",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkconfirm",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkemail",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkname",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkpw",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkterms",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_checkuser",
+      "legacy_backup_older_nested_copy_assets_js_auth_initsignup_strength",
+      "legacy_backup_older_nested_copy_assets_js_auth_login",
+      "legacy_backup_older_nested_copy_assets_js_auth_logout",
+      "legacy_backup_older_nested_copy_assets_js_auth_read",
+      "legacy_backup_older_nested_copy_assets_js_auth_register",
+      "legacy_backup_older_nested_copy_assets_js_auth_remove",
+      "legacy_backup_older_nested_copy_assets_js_auth_renderbanner",
+      "legacy_backup_older_nested_copy_assets_js_auth_rendernav",
+      "legacy_backup_older_nested_copy_assets_js_auth_rendernav_link",
+      "legacy_backup_older_nested_copy_assets_js_auth_safenext",
+      "legacy_backup_older_nested_copy_assets_js_auth_seterror",
+      "legacy_backup_older_nested_copy_assets_js_auth_settermserror",
+      "legacy_backup_older_nested_copy_assets_js_auth_showmessages",
+      "legacy_backup_older_nested_copy_assets_js_auth_takeflash",
+      "legacy_backup_older_nested_copy_assets_js_auth_takeold",
+      "legacy_backup_older_nested_copy_assets_js_auth_wirepasswordtoggles",
+      "legacy_backup_older_nested_copy_assets_js_auth_write"
+    ],
+    "4": [
+      "includes_auth",
+      "includes_auth_auth_boot",
+      "includes_auth_client_ip",
+      "includes_auth_csrf_field",
+      "includes_auth_csrf_token",
+      "includes_auth_csrf_verify",
+      "includes_auth_current_user",
+      "includes_auth_flash_get",
+      "includes_auth_flash_set",
+      "includes_auth_is_admin",
+      "includes_auth_is_https",
+      "includes_auth_login_clear_failures",
+      "includes_auth_login_is_locked",
+      "includes_auth_login_record_failure",
+      "includes_auth_login_user",
+      "includes_auth_logout_user",
+      "includes_auth_old_get",
+      "includes_auth_old_set",
+      "includes_auth_php_pdo",
+      "includes_auth_redirect",
+      "includes_auth_remember_cookie_set",
+      "includes_auth_remember_forget",
+      "includes_auth_remember_issue",
+      "includes_auth_remember_restore",
+      "includes_auth_require_admin",
+      "includes_auth_require_login",
+      "includes_auth_safe_next",
+      "includes_auth_session_start_secure",
+      "includes_db",
+      "includes_db_app_config",
+      "includes_db_db",
+      "includes_db_php_pdo"
+    ],
+    "5": [
+      "legacy_backup_includes_auth",
+      "legacy_backup_includes_auth_auth_boot",
+      "legacy_backup_includes_auth_client_ip",
+      "legacy_backup_includes_auth_csrf_field",
+      "legacy_backup_includes_auth_csrf_token",
+      "legacy_backup_includes_auth_csrf_verify",
+      "legacy_backup_includes_auth_current_user",
+      "legacy_backup_includes_auth_e",
+      "legacy_backup_includes_auth_flash_get",
+      "legacy_backup_includes_auth_flash_set",
+      "legacy_backup_includes_auth_is_https",
+      "legacy_backup_includes_auth_login_clear_failures",
+      "legacy_backup_includes_auth_login_is_locked",
+      "legacy_backup_includes_auth_login_record_failure",
+      "legacy_backup_includes_auth_login_user",
+      "legacy_backup_includes_auth_logout_user",
+      "legacy_backup_includes_auth_old_get",
+      "legacy_backup_includes_auth_old_set",
+      "legacy_backup_includes_auth_php_pdo",
+      "legacy_backup_includes_auth_redirect",
+      "legacy_backup_includes_auth_remember_cookie_set",
+      "legacy_backup_includes_auth_remember_forget",
+      "legacy_backup_includes_auth_remember_issue",
+      "legacy_backup_includes_auth_remember_restore",
+      "legacy_backup_includes_auth_require_login",
+      "legacy_backup_includes_auth_safe_next",
+      "legacy_backup_includes_auth_session_start_secure",
+      "legacy_backup_includes_db",
+      "legacy_backup_includes_db_app_config",
+      "legacy_backup_includes_db_db",
+      "legacy_backup_includes_db_php_pdo"
+    ],
+    "6": [
+      "cart_addtocart",
+      "cart_changeqty",
+      "cart_clearcart",
+      "cart_count",
+      "cart_formatpeso",
+      "cart_getcart",
+      "cart_js_cart",
+      "cart_removeitem",
+      "cart_savecart",
+      "cart_updatebadge"
+    ],
+    "7": [
+      "includes_auth_e",
+      "includes_shop",
+      "includes_shop_badge",
+      "includes_shop_find_order",
+      "includes_shop_must_db",
+      "includes_shop_order_summary",
+      "includes_shop_page_footer",
+      "includes_shop_page_header",
+      "includes_shop_peso",
+      "includes_shop_php_pdo"
+    ],
+    "8": [
+      "jmk_fr_cart",
+      "jmk_fr_cart_addtocart",
+      "jmk_fr_cart_changeqty",
+      "jmk_fr_cart_clearcart",
+      "jmk_fr_cart_count",
+      "jmk_fr_cart_formatpeso",
+      "jmk_fr_cart_getcart",
+      "jmk_fr_cart_removeitem",
+      "jmk_fr_cart_savecart",
+      "jmk_fr_cart_updatebadge"
+    ],
+    "9": [
+      "legacy_backup_cart_addtocart",
+      "legacy_backup_cart_changeqty",
+      "legacy_backup_cart_clearcart",
+      "legacy_backup_cart_count",
+      "legacy_backup_cart_formatpeso",
+      "legacy_backup_cart_getcart",
+      "legacy_backup_cart_js_legacy_backup_cart",
+      "legacy_backup_cart_removeitem",
+      "legacy_backup_cart_savecart",
+      "legacy_backup_cart_updatebadge"
+    ],
+    "10": [
+      "legacy_backup_older_nested_copy_cart",
+      "legacy_backup_older_nested_copy_cart_addtocart",
+      "legacy_backup_older_nested_copy_cart_changeqty",
+      "legacy_backup_older_nested_copy_cart_clearcart",
+      "legacy_backup_older_nested_copy_cart_count",
+      "legacy_backup_older_nested_copy_cart_formatpeso",
+      "legacy_backup_older_nested_copy_cart_getcart",
+      "legacy_backup_older_nested_copy_cart_removeitem",
+      "legacy_backup_older_nested_copy_cart_savecart",
+      "legacy_backup_older_nested_copy_cart_updatebadge"
+    ],
+    "11": [
+      "jmk_fr_assets_js_modal",
+      "jmk_fr_assets_js_modal_bad",
+      "jmk_fr_assets_js_modal_busy",
+      "jmk_fr_assets_js_modal_clear",
+      "jmk_fr_assets_js_modal_close",
+      "jmk_fr_assets_js_modal_open",
+      "jmk_fr_assets_js_modal_show",
+      "jmk_fr_assets_js_modal_switchto"
+    ],
+    "12": [
+      "legacy_backup_modal",
+      "legacy_backup_modal_bad",
+      "legacy_backup_modal_busy",
+      "legacy_backup_modal_clear",
+      "legacy_backup_modal_close",
+      "legacy_backup_modal_open",
+      "legacy_backup_modal_show",
+      "legacy_backup_modal_switchto"
+    ],
+    "13": [
+      "legacy_backup_older_nested_copy_assets_js_modal",
+      "legacy_backup_older_nested_copy_assets_js_modal_bad",
+      "legacy_backup_older_nested_copy_assets_js_modal_busy",
+      "legacy_backup_older_nested_copy_assets_js_modal_clear",
+      "legacy_backup_older_nested_copy_assets_js_modal_close",
+      "legacy_backup_older_nested_copy_assets_js_modal_open",
+      "legacy_backup_older_nested_copy_assets_js_modal_show",
+      "legacy_backup_older_nested_copy_assets_js_modal_switchto"
+    ],
+    "14": [
+      "checkout",
+      "checkout_button",
+      "checkout_cart",
+      "checkout_cell",
+      "checkout_render",
+      "checkout_sync"
+    ],
+    "15": [
+      "includes_flash_messages",
+      "includes_flash_messages_closure_1",
+      "includes_flash_messages_closure_2"
+    ],
+    "16": [
+      "jmk_fr_api_auth",
+      "jmk_fr_api_auth_out",
+      "jmk_fr_api_auth_user_json"
+    ],
+    "17": [
+      "jmk_fr_api_config",
+      "jmk_fr_api_config_db",
+      "jmk_fr_api_config_php_pdo"
+    ],
+    "18": [
+      "legacy_backup_api_auth",
+      "legacy_backup_api_auth_out",
+      "legacy_backup_api_auth_user_json"
+    ],
+    "19": [
+      "legacy_backup_api_config",
+      "legacy_backup_api_config_db",
+      "legacy_backup_api_config_php_pdo"
+    ],
+    "20": [
+      "legacy_backup_includes_flash_messages",
+      "legacy_backup_includes_flash_messages_closure_1",
+      "legacy_backup_includes_flash_messages_closure_2"
+    ],
+    "21": [
+      "legacy_backup_older_nested_copy_api_auth",
+      "legacy_backup_older_nested_copy_api_auth_out",
+      "legacy_backup_older_nested_copy_api_auth_user_json"
+    ],
+    "22": [
+      "legacy_backup_older_nested_copy_api_config",
+      "legacy_backup_older_nested_copy_api_config_db",
+      "legacy_backup_older_nested_copy_api_config_php_pdo"
+    ],
+    "23": [
+      "cart_php_cart",
+      "cart_render"
+    ],
+    "24": [
+      "legacy_backup_cart_php_legacy_backup_cart",
+      "legacy_backup_cart_render"
+    ],
+    "25": [
+      "aboutus"
+    ],
+    "26": [
+      "account"
+    ],
+    "27": [
+      "admin"
+    ],
+    "28": [
+      "admin_order"
+    ],
+    "29": [
+      "admin_orders"
+    ],
+    "30": [
+      "contact"
+    ],
+    "31": [
+      "forgot_password"
+    ],
+    "32": [
+      "includes_auth_bottom"
+    ],
+    "33": [
+      "includes_auth_top"
+    ],
+    "34": [
+      "includes_config"
+    ],
+    "35": [
+      "includes_config_sample"
+    ],
+    "36": [
+      "includes_flash_banner"
+    ],
+    "37": [
+      "includes_nav_auth"
+    ],
+    "38": [
+      "includes_products"
+    ],
+    "39": [
+      "index"
+    ],
+    "40": [
+      "legacy_backup_aboutus"
+    ],
+    "41": [
+      "legacy_backup_account"
+    ],
+    "42": [
+      "legacy_backup_contact"
+    ],
+    "43": [
+      "legacy_backup_forgot_password"
+    ],
+    "44": [
+      "legacy_backup_includes_auth_bottom"
+    ],
+    "45": [
+      "legacy_backup_includes_auth_top"
+    ],
+    "46": [
+      "legacy_backup_includes_config"
+    ],
+    "47": [
+      "legacy_backup_includes_config_sample"
+    ],
+    "48": [
+      "legacy_backup_includes_flash_banner"
+    ],
+    "49": [
+      "legacy_backup_includes_nav_auth"
+    ],
+    "50": [
+      "legacy_backup_index"
+    ],
+    "51": [
+      "legacy_backup_login"
+    ],
+    "52": [
+      "legacy_backup_logout"
+    ],
+    "53": [
+      "legacy_backup_product"
+    ],
+    "54": [
+      "legacy_backup_signup"
+    ],
+    "55": [
+      "login"
+    ],
+    "56": [
+      "logout"
+    ],
+    "57": [
+      "order"
+    ],
+    "58": [
+      "payment"
+    ],
+    "59": [
+      "product"
+    ],
+    "60": [
+      "signup"
+    ]
+  },
+  "cohesion": {
+    "0": 0.12684989429175475,
+    "1": 0.14285714285714285,
+    "2": 0.14285714285714285,
+    "3": 0.14285714285714285,
+    "4": 0.13911290322580644,
+    "5": 0.13978494623655913,
+    "6": 0.4222222222222222,
+    "7": 0.3333333333333333,
+    "8": 0.4222222222222222,
+    "9": 0.4222222222222222,
+    "10": 0.4222222222222222,
+    "11": 0.35714285714285715,
+    "12": 0.35714285714285715,
+    "13": 0.35714285714285715,
+    "14": 0.5333333333333333,
+    "15": 0.6666666666666666,
+    "16": 0.6666666666666666,
+    "17": 0.6666666666666666,
+    "18": 0.6666666666666666,
+    "19": 0.6666666666666666,
+    "20": 0.6666666666666666,
+    "21": 0.6666666666666666,
+    "22": 0.6666666666666666,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0
+  },
+  "gods": [
+    {
+      "id": "jmk_fr_assets_js_profile_wire",
+      "label": "wire()",
+      "degree": 29
+    },
+    {
+      "id": "jmk_fr_assets_js_auth_initsignup",
+      "label": "initSignup()",
+      "degree": 15
+    },
+    {
+      "id": "legacy_backup_auth_initsignup",
+      "label": "initSignup()",
+      "degree": 15
+    },
+    {
+      "id": "legacy_backup_older_nested_copy_assets_js_auth_initsignup",
+      "label": "initSignup()",
+      "degree": 15
+    },
+    {
+      "id": "jmk_fr_assets_js_auth_initlogin",
+      "label": "initLogin()",
+      "degree": 12
+    },
+    {
+      "id": "legacy_backup_auth_initlogin",
+      "label": "initLogin()",
+      "degree": 12
+    },
+    {
+      "id": "legacy_backup_older_nested_copy_assets_js_auth_initlogin",
+      "label": "initLogin()",
+      "degree": 12
+    },
+    {
+      "id": "includes_auth_session_start_secure",
+      "label": "session_start_secure()",
+      "degree": 12
+    },
+    {
+      "id": "legacy_backup_includes_auth_session_start_secure",
+      "label": "session_start_secure()",
+      "degree": 12
+    },
+    {
+      "id": "jmk_fr_assets_js_profile_rendertab",
+      "label": "renderTab()",
+      "degree": 10
+    }
+  ],
+  "surprises": [
+    {
+      "source": "must_db()",
+      "target": "db()",
+      "source_files": [
+        "includes/shop.php",
+        "includes/db.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "page_header()",
+      "target": "e()",
+      "source_files": [
+        "includes/shop.php",
+        "includes/auth.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `page_header()` unexpectedly reaches hub `e()`"
+    },
+    {
+      "source": "is_admin()",
+      "target": "db()",
+      "source_files": [
+        "includes/auth.php",
+        "includes/db.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "login_is_locked()",
+      "target": "app_config()",
+      "source_files": [
+        "includes/auth.php",
+        "includes/db.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "remember_forget()",
+      "target": "db()",
+      "source_files": [
+        "includes/auth.php",
+        "includes/db.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `e()` connect `Order Summary` to `Secure PHP Session`?",
+      "why": "High betweenness centrality (0.003) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 5 inferred relationships involving `wire()` (e.g. with `closeSidebar()` and `doLogout()`) actually correct?",
+      "why": "`wire()` has 5 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `UI Rendering` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.12684989429175475 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 5 inferred relationships involving `initSignup()` (e.g. with `checkEmail()` and `checkName()`) actually correct?",
+      "why": "`initSignup()` has 5 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Auth Initialization` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 5 inferred relationships involving `initSignup()` (e.g. with `checkEmail()` and `checkName()`) actually correct?",
+      "why": "`initSignup()` has 5 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Auth Initialization` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
