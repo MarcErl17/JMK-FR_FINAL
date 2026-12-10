@@ -16,7 +16,7 @@ page_header('Orders Management');
             <tr>
                 <td><?= e($o['order_number']) ?></td>
                 <td><?= e($o['customer_name']) ?></td>
-                <td><?= e(date('M j, Y g:i A', strtotime($o['created_at']))) ?></td>
+                <td><?= e(fmt_datetime($o['created_at'], 'M j, Y g:i A')) ?></td>
                 <td><?= peso($o['total']) ?></td>
                 <td><?= e(PAYMENT_METHODS[$o['method']]) ?></td>
                 <td><?= badge($o['payment_status']) ?></td>

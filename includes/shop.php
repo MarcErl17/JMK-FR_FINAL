@@ -15,12 +15,26 @@ const MAX_QTY = 50;
 
 function peso($n): string { return '₱' . number_format((float)$n, 2); }
 
+/** Formats a SQLite UTC datetime (datetime('now')) in the server's local timezone. */
+function fmt_datetime(?string $utc, string $format): string
+{
+    if ($utc === null || $utc === '') {
+        return '';
+    }
+    try {
+        $dt = new DateTimeImmutable($utc, new DateTimeZone('UTC'));
+        return $dt->setTimezone(new DateTimeZone(date_default_timezone_get()))->format($format);
+    } catch (Exception $e) {
+        return $utc;
+    }
+}
+
 function must_db(): PDO
 {
     $pdo = db();
     if (!$pdo) {
         http_response_code(503);
-        exit('The database is unavailable. Please check that MySQL is running.');
+        exit('The database is unavailable. Check that the SQLite database file exists and is writable (see README_SETUP.md).');
     }
     return $pdo;
 }
@@ -95,7 +109,7 @@ function order_summary(PDO $pdo, array $o): void
     <div class="panel">
         <dl class="details">
             <dt>Order number</dt><dd><?= e($o['order_number']) ?></dd>
-            <dt>Order date</dt><dd><?= e(date('M j, Y g:i A', strtotime($o['created_at']))) ?></dd>
+            <dt>Order date</dt><dd><?= e(fmt_datetime($o['created_at'], 'M j, Y g:i A')) ?></dd>
             <dt>Order status</dt><dd><?= badge($o['order_status']) ?></dd>
             <dt>Payment method</dt><dd><?= e(PAYMENT_METHODS[$o['method']]) ?></dd>
             <dt>Payment status</dt><dd><?= badge($o['payment_status']) ?></dd>

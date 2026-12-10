@@ -1,0 +1,36 @@
+# ---- SQLite database (created with database.sql, never commit) ----
+database.sqlite
+database.sqlite-wal
+database.sqlite-shm
+database.sqlite-journal
+*.sqlite
+*.sqlite3
+*.db
+
+# ---- Local configuration (copy includes/config.sample.php) ----
+includes/config.php
+
+# ---- Legacy reference copies (old development credentials; never deploy) ----
+_legacy_backup/**/config.php
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Temporary and editor files ----
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# ---- IDE / editor settings ----
+.idea/
+.vscode/
+
+# ---- Local environment files ----
+.env
+.env.*

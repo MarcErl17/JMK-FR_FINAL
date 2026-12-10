@@ -16,7 +16,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
     $ref = 'DEMO-' . strtoupper($o['method']) . '-' . strtoupper(bin2hex(random_bytes(6)));
     // "status = Pending" means a second click changes nothing.
-    $st = $pdo->prepare("UPDATE payments SET status = 'Paid', transaction_ref = ?, paid_at = NOW() WHERE order_id = ? AND status = 'Pending'");
+    $st = $pdo->prepare("UPDATE payments SET status = 'Paid', transaction_ref = ?, paid_at = datetime('now') WHERE order_id = ? AND status = 'Pending'");
     $st->execute([$ref, $o['id']]);
     if ($st->rowCount() === 1) { flash_set('success', 'Demo payment successful! Reference: ' . $ref . ' (no money was transferred).'); }
     redirect($view . '&placed=1');

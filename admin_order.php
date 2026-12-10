@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $pdo->beginTransaction();
             $pdo->prepare('UPDATE orders SET order_status = ? WHERE id = ?')->execute([$order, $o['id']]);
             if ($pay !== $o['payment_status']) {
-                $pdo->prepare('UPDATE payments SET status = ?, paid_at = ' . ($pay === 'Paid' ? 'NOW()' : 'NULL') . ' WHERE order_id = ?')
+                $pdo->prepare('UPDATE payments SET status = ?, paid_at = ' . ($pay === 'Paid' ? "datetime('now')" : 'NULL') . ' WHERE order_id = ?')
                     ->execute([$pay, $o['id']]);
             }
             $pdo->commit();

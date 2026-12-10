@@ -25,7 +25,7 @@ page_header('My Account');
         <dt>Full name</dt><dd><?= e($row['full_name']) ?></dd>
         <dt>Username</dt><dd><?= e($row['username']) ?></dd>
         <dt>Email</dt><dd><?= e($row['email']) ?></dd>
-        <dt>Member since</dt><dd><?= e(date('F j, Y', strtotime($row['created_at']))) ?></dd>
+        <dt>Member since</dt><dd><?= e(fmt_datetime($row['created_at'], 'F j, Y')) ?></dd>
     </dl>
     <a href="logout.php" class="btn">Logout</a>
 </div>
@@ -40,7 +40,7 @@ page_header('My Account');
         <?php foreach ($orders as $o): ?>
             <tr>
                 <td><?= e($o['order_number']) ?></td>
-                <td><?= e(date('M j, Y', strtotime($o['created_at']))) ?></td>
+                <td><?= e(fmt_datetime($o['created_at'], 'M j, Y')) ?></td>
                 <td><?= peso($o['total']) ?></td>
                 <td><?= e(PAYMENT_METHODS[$o['method']]) ?></td>
                 <td><?= badge($o['payment_status']) ?></td>

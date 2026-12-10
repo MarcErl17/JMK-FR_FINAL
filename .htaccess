@@ -1,0 +1,37 @@
+# JMK FR FOODHOUSE - Apache access hardening (Apache 2.4+).
+# Used when the application is served by Apache with AllowOverride enabled.
+# The production virtual-host template in deploy/apache-jmk-fr.conf contains
+# the same protections and is preferred when AllowOverride is None.
+#
+# Nginx does not read .htaccess: configure equivalent deny rules or, preferably,
+# place database.sqlite outside the document root and point db_path at it.
+
+# No directory listings, server-side includes or CGI execution.
+Options -Indexes -Includes -ExecCGI
+
+# Never serve the SQLite database, schema dumps, backups, logs, docs or tooling.
+<FilesMatch "(?i)^(database\.sqlite.*|composer\.(json|lock)|package(-lock)?\.json|yarn\.lock|phpunit\.xml(\.dist)?|Dockerfile|docker-compose\.ya?ml|.*\.(sqlite3?|db|sql|sqlite-journal|bak|log|md|ini|conf|dist|example))$">
+    Require all denied
+</FilesMatch>
+
+# Deny access to version-control, internal, deployment and generated directories.
+RedirectMatch 404 (?i)/(\.git|\.hg|\.svn|includes|deploy|graphify-out|_legacy_backup)(/|$)
+
+# Deny hidden environment/config files.
+<FilesMatch "(?i)^\.(env|env\..*|git.*|htaccess|htpasswd)$">
+    Require all denied
+</FilesMatch>
+
+# Baseline response hardening for shared hosting. HSTS belongs in the HTTPS
+# virtual host (see deploy/apache-jmk-fr.conf), never in an HTTP-wide file.
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    Header always set Cross-Origin-Opener-Policy "same-origin"
+    Header always set Cross-Origin-Resource-Policy "same-origin"
+    Header always set X-Permitted-Cross-Domain-Policies "none"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+    Header unset X-Powered-By
+</IfModule>

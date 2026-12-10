@@ -29,8 +29,16 @@ function safe_next(?string $next, string $default = 'index.php'): string
 
 function is_https(): bool
 {
-    return (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
-        || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+    if (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') {
+        return true;
+    }
+    // Do not trust a client-supplied X-Forwarded-Proto unless the deployment
+    // explicitly says a trusted reverse proxy sets it (config trust_proxy).
+    if (empty(app_config()['trust_proxy'])) {
+        return false;
+    }
+    $proto = strtolower(trim(explode(',', (string)($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? ''))[0]));
+    return $proto === 'https';
 }
 
 /* ---------- Sessions ---------- */
@@ -219,10 +227,11 @@ function remember_issue(int $userId): void
     $selector  = bin2hex(random_bytes(9));
     $validator = bin2hex(random_bytes(32));
     $expires   = time() + $days * 86400;
+    $expires_at = date('Y-m-d H:i:s', $expires);
     try {
         $pdo->prepare('INSERT INTO remember_tokens (user_id, selector, validator_hash, expires_at)
-                       VALUES (?, ?, ?, FROM_UNIXTIME(?))')
-            ->execute([$userId, $selector, hash('sha256', $validator), $expires]);
+                       VALUES (?, ?, ?, ?)')
+            ->execute([$userId, $selector, hash('sha256', $validator), $expires_at]);
         remember_cookie_set($selector . ':' . $validator, $expires);
     } catch (PDOException $e) {
         error_log('[JMK FR] remember_issue: ' . $e->getMessage());
@@ -241,8 +250,8 @@ function remember_restore(): void
     try {
         $st = $pdo->prepare('SELECT t.id, t.validator_hash, u.id AS uid, u.full_name, u.username
                              FROM remember_tokens t JOIN users u ON u.id = t.user_id
-                             WHERE t.selector = ? AND t.expires_at > NOW() LIMIT 1');
-        $st->execute([$parts[0]]);
+                             WHERE t.selector = ? AND t.expires_at > ? LIMIT 1');
+        $st->execute([$parts[0], date('Y-m-d H:i:s')]);
         $row = $st->fetch();
         if ($row && hash_equals($row['validator_hash'], hash('sha256', $parts[1]))) {
             $pdo->prepare('DELETE FROM remember_tokens WHERE id = ?')->execute([$row['id']]);
@@ -279,12 +288,14 @@ function client_ip(): string
 function login_is_locked(PDO $pdo, string $identifier): bool
 {
     $c = app_config();
+    // SQLite stores attempted_at as UTC (datetime('now')), so the cutoff must be UTC too.
+    $cutoff = gmdate('Y-m-d H:i:s', time() - (int)$c['lockout_minutes'] * 60);
     $st = $pdo->prepare('SELECT
             SUM(identifier = ?) AS same_account,
             COUNT(*)            AS from_ip
         FROM login_attempts
-        WHERE ip_address = ? AND attempted_at > DATE_SUB(NOW(), INTERVAL ? MINUTE)');
-    $st->execute([$identifier, client_ip(), (int)$c['lockout_minutes']]);
+        WHERE ip_address = ? AND attempted_at > ?');
+    $st->execute([$identifier, client_ip(), $cutoff]);
     $r = $st->fetch();
     return (int)$r['same_account'] >= (int)$c['max_attempts'] || (int)$r['from_ip'] >= (int)$c['max_attempts'] * 4;
 }
