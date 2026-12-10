@@ -1,0 +1,39 @@
+/* Checkout, order history and admin pages - same palette and fonts as the rest of the site */
+body.shop-page { background: #982121; }
+.shop { width: 100%; max-width: 1100px; margin: 0 auto; padding: 32px 4% 48px; flex: 1; }
+.shop-title { font-family: 'Playfair Display', serif; font-size: 36px; color: #ffd166; text-align: center; margin-bottom: 24px; }
+.shop h3 { font-family: 'Playfair Display', serif; color: #ffd166; margin-bottom: 12px; }
+.shop .panel { background: #6F1717; border: 1px solid #813531; border-radius: 15px; padding: 22px; margin-bottom: 20px; }
+.shop [hidden] { display: none !important; }
+.table-wrap { overflow-x: auto; }
+.shop table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.shop th, .shop td { text-align: left; padding: 10px 8px; border-bottom: 1px solid rgba(255,255,255,.15); }
+.shop thead th { background: #fff; color: #982121; }
+.shop tfoot th { color: #ffd166; font-size: 16px; }
+.shop label { display: block; margin-bottom: 14px; font-size: 14px; }
+.shop input:not([type=radio]), .shop textarea, .shop select {
+    display: block; width: 100%; margin-top: 4px; padding: 10px 12px; font: inherit;
+    background: #fff5f5; color: #3d0808; border: 1px solid #813531; border-radius: 10px; }
+.shop fieldset { border: 0; margin-bottom: 14px; }
+.shop .choice { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.shop .small { font: inherit; font-size: 13px; font-weight: 600; background: #ffd166; color: #982121; border: 0; border-radius: 20px; padding: 4px 12px; cursor: pointer; }
+.shop .qty { display: inline-flex; gap: 10px; align-items: center; }
+.shop .link { color: #ffd166; text-decoration: underline; }
+.shop .actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: center; margin-bottom: 16px; }
+.row-actions { display: flex; gap: 8px; align-items: center; }
+.details { display: grid; grid-template-columns: max-content 1fr; gap: 8px 18px; margin-bottom: 14px; font-size: 14px; }
+.details dt { color: #ffcccc; }
+.details dd { word-break: break-word; }
+.note { color: #ffcccc; font-size: 13px; margin: 8px 0 14px; text-align: center; }
+.center { text-align: center; max-width: 520px; margin-left: auto; margin-right: auto; }
+.demo-flag { background: #ffd166; color: #3d0808; font-weight: 700; border-radius: 10px; padding: 8px; margin-bottom: 14px; }
+.amount { font-size: 30px; font-weight: 700; color: #ffd166; margin-bottom: 14px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; background: #fff5f5; color: #3d0808; white-space: nowrap; }
+.badge-paid, .badge-completed { background: #1f4d34; color: #dcffe8; }
+.badge-pending, .badge-unpaid { background: #ffd166; color: #3d0808; }
+.badge-cancelled { background: #3d0808; color: #ffd9d9; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.stats .panel { text-align: center; }
+.stats strong { display: block; font-size: 30px; color: #ffd166; }
+@media (max-width: 600px) { .shop-title { font-size: 28px; } .details { grid-template-columns: 1fr; gap: 2px; } }
+@media (max-width: 600px) { .shop { padding-left: 10px; padding-right: 10px; } .shop .panel { padding: 14px 10px; } .shop table { font-size: 12px; } .shop th, .shop td { padding: 8px 3px; } .shop .qty { gap: 5px; } .shop .small { padding: 4px 8px; } }
