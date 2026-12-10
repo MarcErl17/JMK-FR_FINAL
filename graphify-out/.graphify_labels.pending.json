@@ -2,5 +2,9 @@
   "0": "assets/js/auth.js",
   "1": "db-status.php",
   "8": "backup-jmk-fr.sh",
-  "11": "restore-jmk-fr.sh"
+  "11": "restore-jmk-fr.sh",
+  "16": "includes/cart.php",
+  "17": "set-admin-password.php",
+  "61": "cart_handler.php",
+  "62": "reset-admin-password.php"
 }

@@ -104,6 +104,19 @@ manually if you prefer (below).
 
 3. Log out and log in again. An **Admin** link appears in the navigation.
 
+To change an existing administrator password safely (local or production), use
+the CLI helper instead of writing a hash by hand:
+
+```bash
+php scripts/set-admin-password.php --email=admin@jmkfoodhouse.com
+```
+
+It prompts for the password without echoing it, requires the account to already
+be an admin, updates exactly one row with a prepared statement, verifies the new
+hash, and leaves the role and all other data unchanged. Never paste a literal
+string such as `YOUR_ACTUAL_HASH` into `password_hash`; a stored password must be
+the output of `password_hash()`, not text.
+
 Nobody can choose the admin role from the website. If you are locked out by the
 rate limiter (`max_attempts` in `includes/config.php`), remove old failures:
 

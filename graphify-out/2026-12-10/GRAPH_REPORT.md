@@ -1,23 +1,22 @@
 # Graph Report - JMK_FR  (2026-12-10)
 
 ## Corpus Check
-- 66 files · ~48,099 words
+- 67 files · ~49,876 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: (none) 7, .conf 1, .ini 1)
 
 ## Summary
-- 264 nodes · 427 edges · 59 communities (12 shown, 47 thin omitted)
-- Extraction: 87% EXTRACTED · 13% INFERRED · 0% AMBIGUOUS · INFERRED: 56 edges (avg confidence: 0.85)
+- 273 nodes · 455 edges · 59 communities (12 shown, 47 thin omitted)
+- Extraction: 85% EXTRACTED · 15% INFERRED · 0% AMBIGUOUS · INFERRED: 67 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7b3ef61d`
+- Built from commit: `72842bb3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - assets/js/auth.js
-- db
 - Auth Initialization
 - Auth Initialization
 - Secure PHP Session
@@ -40,12 +39,12 @@
 1. `initSignup()` - 15 edges
 2. `initSignup()` - 15 edges
 3. `session_start_secure()` - 12 edges
-4. `initLogin()` - 12 edges
+4. `db()` - 12 edges
 5. `initLogin()` - 12 edges
-6. `session_start_secure()` - 12 edges
-7. `boot()` - 9 edges
+6. `initLogin()` - 12 edges
+7. `session_start_secure()` - 12 edges
 8. `boot()` - 9 edges
-9. `flash()` - 8 edges
+9. `boot()` - 9 edges
 10. `flash()` - 8 edges
 
 ## Surprising Connections (you probably didn't know these)
@@ -55,10 +54,10 @@
   includes/shop.php → includes/auth.php
 - `order_summary()` --calls--> `e()`  [INFERRED]
   includes/shop.php → includes/auth.php
-- `login_is_locked()` --calls--> `app_config()`  [INFERRED]
-  _legacy_backup/includes/auth.php → _legacy_backup/includes/db.php
-- `remember_forget()` --calls--> `db()`  [INFERRED]
-  _legacy_backup/includes/auth.php → _legacy_backup/includes/db.php
+- `is_https()` --calls--> `app_config()`  [INFERRED]
+  includes/auth.php → includes/db.php
+- `is_admin()` --calls--> `app_log_exception()`  [INFERRED]
+  includes/auth.php → includes/db.php
 
 ## Import Cycles
 - None detected.
@@ -78,8 +77,8 @@ Cohesion: 0.14
 Nodes (33): boot(), busy(), call(), currentUser(), el(), firstName(), flash(), init() (+25 more)
 
 ### Community 4 - "Secure PHP Session"
-Cohesion: 0.16
-Nodes (25): auth_boot(), client_ip(), csrf_field(), csrf_token(), csrf_verify(), current_user(), flash_get(), flash_set() (+17 more)
+Cohesion: 0.12
+Nodes (34): auth_boot(), client_ip(), csrf_field(), csrf_token(), csrf_verify(), current_user(), flash_get(), flash_set() (+26 more)
 
 ### Community 5 - "Secure PHP Session"
 Cohesion: 0.14
@@ -120,7 +119,7 @@ Nodes (4): button(), cart(), cell(), render()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `e()` connect `Order Summary` to `Secure PHP Session`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
 - **Are the 5 inferred relationships involving `initSignup()` (e.g. with `checkEmail()` and `checkName()`) actually correct?**
   _`initSignup()` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Auth Initialization` be split into smaller, more focused modules?**
@@ -129,5 +128,7 @@ _Questions this graph is uniquely positioned to answer:_
   _`initSignup()` has 5 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Auth Initialization` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+- **Are the 4 inferred relationships involving `db()` (e.g. with `is_admin()` and `remember_forget()`) actually correct?**
+  _`db()` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Secure PHP Session` be split into smaller, more focused modules?**
-  _Cohesion score 0.13978494623655913 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11666666666666667 - nodes in this community are weakly interconnected._

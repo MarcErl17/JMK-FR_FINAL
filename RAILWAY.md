@@ -54,6 +54,35 @@ initialization the application would do on the first request.
 If SSH is unavailable, use `railway logs` and filter for `[JMK FR]`, then register
 an account and confirm the success message.
 
+## Reset an administrator password
+
+Use the CLI script from the application root inside the Railway container. It
+resolves the same database path as the application and changes **only** the one
+existing account with the given email.
+
+```bash
+php scripts/set-admin-password.php --email=admin@jmkfoodhouse.com
+```
+
+It prompts for the new password twice without echoing it. The account must
+already exist and have the `admin` role; the role is preserved. The script uses
+`password_hash()` and a prepared `UPDATE`, verifies the result with
+`password_verify()`, confirms that exactly one row changed, revokes that
+account's remember-me tokens, and clears its lockout entries. It never prints or
+logs the password or hash.
+
+For a non-interactive run (for example automation), pipe the password on stdin:
+
+```bash
+printf '%s\n' 'NewPassword1' | php scripts/set-admin-password.php --email=admin@jmkfoodhouse.com --password-stdin
+```
+
+A command containing the password can be stored in shell history, so prefer the
+interactive prompt. Use the Railway dashboard's service shell or the CLI
+(`railway ssh`) to run it inside the container. If SSH is disabled, enable it or
+ask the project owner to run the command. Do not download, edit and re-upload the
+live database, and do not replace it with a local copy.
+
 ## Verify registration after deployment
 
 1. Open `/signup.php`.

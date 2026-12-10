@@ -235,16 +235,16 @@
     "ast_empty": true
   },
   "cart.js": {
-    "mtime": 1796880929.5408227,
-    "seen": 1796885218.0240698,
-    "ast_hash": "bb5e68a0879878218d83c005c2773db3",
-    "semantic_hash": "bb5e68a0879878218d83c005c2773db3"
+    "mtime": 1796898212.492334,
+    "seen": 1796901343.913678,
+    "ast_hash": "caebf75c03558e43bd150907895393a3",
+    "semantic_hash": ""
   },
   "cart.php": {
-    "mtime": 1796880929.5409286,
-    "seen": 1796885218.0240953,
-    "ast_hash": "1291602d26ccc016265da08de53e8be4",
-    "semantic_hash": "1291602d26ccc016265da08de53e8be4"
+    "mtime": 1796898273.5454817,
+    "seen": 1796901343.9136813,
+    "ast_hash": "339ac4c41324532f0b80075ba6117744",
+    "semantic_hash": ""
   },
   "checkout.php": {
     "mtime": 1796896144.6744075,
@@ -355,10 +355,10 @@
     "semantic_hash": ""
   },
   "product.php": {
-    "mtime": 1796880929.5547214,
-    "seen": 1796885218.0247395,
-    "ast_hash": "df8bc3a36a030b843065ebb626309a43",
-    "semantic_hash": "df8bc3a36a030b843065ebb626309a43"
+    "mtime": 1796898269.0761423,
+    "seen": 1796901343.9145532,
+    "ast_hash": "9bbb3dd295abeda6cfc84c9be123a5e4",
+    "semantic_hash": ""
   },
   "signup.php": {
     "mtime": 1796896144.6744075,
@@ -367,9 +367,9 @@
     "semantic_hash": ""
   },
   "README_SETUP.md": {
-    "mtime": 1796896687.0157416,
-    "seen": 1796897142.599392,
-    "ast_hash": "843f251a81c597d48d3392255b979212",
+    "mtime": 1796901337.1860828,
+    "seen": 1796901343.9147127,
+    "ast_hash": "5f5a5d627d5fdf3b8e3b7721e8a3e8ea",
     "semantic_hash": ""
   },
   "_legacy_backup/README_SETUP.md": {
@@ -739,9 +739,33 @@
     "semantic_hash": ""
   },
   "RAILWAY.md": {
-    "mtime": 1796897173.2250743,
-    "seen": 1796897186.500632,
-    "ast_hash": "d6447e217d377eb7dd5c55a60e207570",
+    "mtime": 1796901421.0535173,
+    "seen": 1796901443.8965719,
+    "ast_hash": "120a97d3417d2af94e55a07fdc18e9e3",
+    "semantic_hash": ""
+  },
+  "ajax/cart_handler.php": {
+    "mtime": 1796898122.6916478,
+    "seen": 1796901343.9134257,
+    "ast_hash": "2be764972afb7a1697c7c4f00342503a",
+    "semantic_hash": ""
+  },
+  "includes/cart.php": {
+    "mtime": 1796898183.7117927,
+    "seen": 1796901343.9140244,
+    "ast_hash": "3f73c9c0a480c85d6b3706f11a7402f9",
+    "semantic_hash": ""
+  },
+  "scripts/reset-admin-password.php": {
+    "mtime": 1796901331.2950523,
+    "seen": 1796901343.9146104,
+    "ast_hash": "b47807228a5cf26b1f8835a305e0b7ce",
+    "semantic_hash": ""
+  },
+  "scripts/set-admin-password.php": {
+    "mtime": 1796901219.213472,
+    "seen": 1796901343.9146135,
+    "ast_hash": "c1d8b66010ecc92a6e6d5cb1a7fd7826",
     "semantic_hash": ""
   }
 }

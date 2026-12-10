@@ -195,9 +195,9 @@
     "semantic_hash": "8363755fa67dfe927825a05e391e26bc"
   },
   "admin_order.php": {
-    "mtime": 1796891489.2220163,
-    "seen": 1796891731.527656,
-    "ast_hash": "48d7821027d2e03e080258fb58886642",
+    "mtime": 1796896144.6744075,
+    "seen": 1796897142.5987098,
+    "ast_hash": "31b9d878c4de1bd8ea8c814614e61a62",
     "semantic_hash": ""
   },
   "admin_orders.php": {
@@ -247,10 +247,10 @@
     "semantic_hash": "1291602d26ccc016265da08de53e8be4"
   },
   "checkout.php": {
-    "mtime": 1796880929.5410383,
-    "seen": 1796885218.0241244,
-    "ast_hash": "e5c3d4f565b994a9ab829f1b75aaa769",
-    "semantic_hash": "e5c3d4f565b994a9ab829f1b75aaa769"
+    "mtime": 1796896144.6744075,
+    "seen": 1796897142.5989509,
+    "ast_hash": "1e7a11fea8fe5c4aeb657a9f0c7a7050",
+    "semantic_hash": ""
   },
   "contact.php": {
     "mtime": 1796880929.5412004,
@@ -265,9 +265,9 @@
     "semantic_hash": "b500b1b7c88d9eafb44542152ecf4955"
   },
   "includes/auth.php": {
-    "mtime": 1796893533.4767654,
-    "seen": 1796893976.611697,
-    "ast_hash": "4d221ce3900013dceb720a273ec5b709",
+    "mtime": 1796896144.6994038,
+    "seen": 1796897142.5990605,
+    "ast_hash": "3b758858016cda47b2ec4fd8d7396a1b",
     "semantic_hash": ""
   },
   "includes/auth_bottom.php": {
@@ -283,15 +283,15 @@
     "semantic_hash": "5f6d69f0c8d5dbb903f8041aaf9a3092"
   },
   "includes/config.sample.php": {
-    "mtime": 1796893533.4767654,
-    "seen": 1796893976.6117685,
-    "ast_hash": "789448b25b5ceefc80ab97b7443cb56f",
+    "mtime": 1796896785.054432,
+    "seen": 1796897142.5991209,
+    "ast_hash": "758b77091917780a05c7d870eb53f1b9",
     "semantic_hash": ""
   },
   "includes/db.php": {
-    "mtime": 1796885795.2045975,
-    "seen": 1796891731.528089,
-    "ast_hash": "f0989a3e3a4789efe6d951e80e7e9f76",
+    "mtime": 1796896526.5495553,
+    "seen": 1796897142.5991223,
+    "ast_hash": "13abc75653c78ff5cadd245d473df5a4",
     "semantic_hash": ""
   },
   "includes/flash_banner.php": {
@@ -331,10 +331,10 @@
     "semantic_hash": "3bd14de861562cf526a5867f9a569d31"
   },
   "login.php": {
-    "mtime": 1796880929.5543249,
-    "seen": 1796885218.0246341,
-    "ast_hash": "5fa0bd95103a7ad44232e48f4c0c0f03",
-    "semantic_hash": "5fa0bd95103a7ad44232e48f4c0c0f03"
+    "mtime": 1796896144.6744075,
+    "seen": 1796897142.599288,
+    "ast_hash": "8c4547957c30f9ab54f1e966d4df2ad5",
+    "semantic_hash": ""
   },
   "logout.php": {
     "mtime": 1796880929.554404,
@@ -361,15 +361,15 @@
     "semantic_hash": "df8bc3a36a030b843065ebb626309a43"
   },
   "signup.php": {
-    "mtime": 1796880929.5548878,
-    "seen": 1796885218.024764,
-    "ast_hash": "78337ae26b87805353a7a56fe00e6b8f",
-    "semantic_hash": "78337ae26b87805353a7a56fe00e6b8f"
+    "mtime": 1796896144.6744075,
+    "seen": 1796897142.5993881,
+    "ast_hash": "51de5206adb7bac78b33fb9fe0b3f386",
+    "semantic_hash": ""
   },
   "README_SETUP.md": {
-    "mtime": 1796893861.0289247,
-    "seen": 1796893976.6121287,
-    "ast_hash": "c57e9da892aa834342c8ec99213fac4c",
+    "mtime": 1796896687.0157416,
+    "seen": 1796897142.599392,
+    "ast_hash": "843f251a81c597d48d3392255b979212",
     "semantic_hash": ""
   },
   "_legacy_backup/README_SETUP.md": {
@@ -727,9 +727,21 @@
     "semantic_hash": ""
   },
   "DEPLOYMENT.md": {
-    "mtime": 1796893720.3560817,
-    "seen": 1796893976.6121264,
-    "ast_hash": "ea1c73106120e14c7fcb0dc06ffc6ed3",
+    "mtime": 1796897131.5618339,
+    "seen": 1796897142.5993896,
+    "ast_hash": "ff4234fcab8a5dbf2a8b4d0863c8295f",
+    "semantic_hash": ""
+  },
+  "scripts/db-status.php": {
+    "mtime": 1796897162.833718,
+    "seen": 1796897186.500558,
+    "ast_hash": "85e1ddc382cf75bb893bf9dc4e4f3def",
+    "semantic_hash": ""
+  },
+  "RAILWAY.md": {
+    "mtime": 1796897173.2250743,
+    "seen": 1796897186.500632,
+    "ast_hash": "d6447e217d377eb7dd5c55a60e207570",
     "semantic_hash": ""
   }
 }
